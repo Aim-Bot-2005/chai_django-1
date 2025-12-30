@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website | Home</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <nav>
+        <div class="logo">MyBrand</div>
+        <ul>
+            <li><a href="{% url 'home'%}">Home</a></li>
+            <li><a href="{% url 'about'%}">About</a></li>
+            <li><a href="{% url 'contact'%}">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Welcome to Our Website</h1>
+        <p>This is a standard multi-page website template. You can use this space to introduce your primary services or mission statement.</p>
+        <p>Explore our pages to learn more about what we do and how to get in touch with us.</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 MyBrand. All rights reserved.</p>
+    </footer>
+</body>
+</html>
